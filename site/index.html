@@ -1,458 +1,277 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mark Matheson | Robotics & Automation Specialist</title>
-<meta name="description" content="Robotics and automation specialist with 15+ years commissioning, troubleshooting, and improving robotic systems. ABB, Dürr, Fanuc.">
-<meta property="og:title" content="Mark Matheson | Robotics & Automation Specialist">
-<meta property="og:description" content="15+ years commissioning, troubleshooting, and improving robotic systems.">
-<meta property="og:image" content="https://markmatheson.dev/img/abb-robot-cell.jpg">
-<meta property="og:url" content="https://markmatheson.dev/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23e8650a'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3EMM%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=2026100902">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Mark Matheson | Robotics &amp; Automation Specialist</title>
+<meta content="Robotics and automation specialist with 15+ years commissioning, troubleshooting, and improving robotic systems. ABB, Dürr, Fanuc." name="description"/>
+<meta content="Mark Matheson | Robotics &amp; Automation Specialist" property="og:title"/>
+<meta content="15+ years commissioning, troubleshooting, and improving robotic systems." property="og:description"/>
+<meta content="https://markmatheson.dev/img/abb-robot-cell.jpg" property="og:image"/>
+<meta content="https://markmatheson.dev/" property="og:url"/>
+<link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ff5a1f'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='15' fill='white' text-anchor='middle'%3EMM%3C/text%3E%3C/svg%3E" rel="icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap" rel="stylesheet">
+<link href="styles.css?v=2026122101" rel="stylesheet"/>
 </head>
 <body>
-
+<a class="skip" href="#projects">Skip to projects</a>
 <header class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <h1>Mark Matheson</h1>
-      <p class="title">Robotics &amp; Automation Specialist</p>
-      <p class="lede">I've spent 15+ years keeping robots running and production moving. I started out on the paint line floor and worked my way up from there.</p>
-      <div class="actions">
-        <a class="btn primary" href="Mark_Matheson_Resume.pdf" download>Download Resume</a>
-        <a class="btn" href="mailto:mark@markmatheson.dev">Email Me</a>
-        <a class="btn" href="https://www.linkedin.com/in/mark-matheson-bb3274138/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://github.com/markmatheson" target="_blank" rel="noopener">GitHub</a>
-      </div>
+  <nav aria-label="Main"><a class="me" href="#top">Mark Matheson</a>
+    <div><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#homelab">Off the clock</a><a href="#contact">Contact</a></div></nav>
+  <div class="stage" id="top">
+    <div class="intro">
+      <h1>I keep robots running.</h1>
+      <p class="lede">I'm Mark Matheson, a robotics and automation specialist. I've spent 15+ years keeping robots running and production moving. I started out on the paint line floor and worked my way up from there.</p>
+      <div class="actions"><a class="btn solid" href="Mark_Matheson_Resume.pdf" download>Download resume</a><a class="btn" href="mailto:mark@markmatheson.dev">Email me</a></div>
+      <div class="who"><img src="img/headshot-2026-11b.jpg" alt="Mark Matheson" width="72" height="72"><p><a href="https://www.linkedin.com/in/mark-matheson-bb3274138/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/markmatheson" target="_blank" rel="noopener">GitHub</a></p></div>
     </div>
-    <img class="headshot" src="img/headshot-2026-11b.jpg" alt="Mark Matheson" width="270" height="270">
+    <svg id="cell" viewBox="40 50 1000 530" role="img" aria-label="A white robot arm laying a bead of sealer on a car body. Tap the car to teach the robot new points.">
+      <rect class="floor" x="-2000" y="548" width="4000" height="32.5"/>
+      <g class="skid"><rect x="70" y="506" width="640" height="14"/><rect x="150" y="484" width="16" height="24"/><rect x="600" y="484" width="16" height="24"/><rect x="110" y="520" width="26" height="28"/><rect x="370" y="520" width="26" height="28"/><rect x="630" y="520" width="26" height="28"/></g>
+      <g id="car">
+        <path class="far" d="M262 320C300 272 340 236 376 230L622 230C642 246 660 288 668 320Z"/>
+        <path class="shell" fill-rule="evenodd" d="M60 470C50 430 54 384 78 364C118 342 190 332 240 324C286 276 330 224 372 214C450 200 560 200 632 214C664 222 692 290 706 332C718 362 718 432 710 472L650 476A58 58 0 0 0 534 476L240 480A58 58 0 0 0 124 476ZM268 318L440 318L440 228L378 232C342 238 306 272 268 318ZM454 227L454 318L556 318L548 227ZM562 228L570 318L664 318C656 288 640 250 622 234Z"/>
+        <path class="line" d="M254 330L254 440Q256 468 272 476M447 326L447 474M562 326L566 400Q560 420 540 436M84 384C260 356 520 352 708 362M462 372h34M268 372h34"/>
+        <path class="lamp" d="M72 376C92 366 116 362 134 362C126 378 98 386 68 388ZM704 344L712 372L690 372L686 344Z"/>
+      </g>
+      <polyline id="plan"/><polyline id="bead"/><g id="pts"></g>
+      <g id="arm">
+        <path class="dk" d="M770 548L784 520L896 520L910 548Z"/><path class="wh" d="M796 520L806 440Q808 412 838 410Q872 410 876 440L884 520Z"/><path class="sh" d="M852 412Q874 416 876 440L884 520L858 520Z"/>
+        <g id="l1"><path class="wh" d="M0 -34L320 -24A24 24 0 0 1 320 24L0 34A34 34 0 0 1 0 -34Z"/><path class="sh" d="M0 34L320 24A24 24 0 0 0 342 8L-32 12A34 34 0 0 0 0 34Z"/></g>
+        <path id="hose"/>
+        <g id="l2"><path class="wh" d="M-52 -26L40 -30L374 -13A14 14 0 0 1 374 14L40 28L-52 26Q-62 0 -52 -26Z"/><path class="sh" d="M-55 10L386 6A14 14 0 0 1 374 14L40 28L-52 26Z"/><circle class="gy" r="17"/><circle class="wh" r="8"/></g>
+        <g id="s0"><circle class="gy" r="24"/><circle class="wh" r="12"/></g>
+        <g id="gun"><circle class="gy" r="17"/><path class="dk" d="M4 -11L46 -9L46 9L4 11Z"/><path class="tip" d="M46 -5L74 -2L74 2L46 5Z"/></g>
+      </g>
+    </svg>
   </div>
+  <section class="pendant" aria-label="Robot program">
+    <div class="say"><h2>Go ahead, program it</h2><p>Tap the car to teach some points, then press Run. The robot lays a bead along your path, and you get the RAPID code for it.</p>
+      <div class="keys"><button id="run" class="btn go">Run</button><button id="undo" class="btn">Undo point</button><button id="clear" class="btn">Clear</button><button id="demo" class="btn">Demo path</button></div>
+      <p class="read"><b id="rp">0</b> points <b id="rl">0.0</b> m of bead <b id="rt">0.0</b> s</p><p id="msg" role="status"></p></div>
+    <pre id="code" tabindex="0" aria-label="RAPID code for the current path"></pre>
+  </section>
 </header>
 
-<section class="stats" aria-label="Key numbers">
-  <div class="wrap stat-grid">
-    <div class="stat"><span class="num">15+</span><span class="lbl">years in robotics &amp; automation</span></div>
-    <div class="stat"><span class="num">95%</span><span class="lbl">equipment availability sustained</span></div>
-    <div class="stat"><span class="num">60s</span><span class="lbl">station cycle times held</span></div>
-    <div class="stat"><span class="num">16</span><span class="lbl">robot cell I programmed, launched on time</span></div>
-  </div>
-</section>
-
-<figure class="banner">
-  <img src="img/abb-robot-cell.jpg" alt="ABB paint robots positioned around a test fixture in a paint booth" loading="lazy">
-  <figcaption>ABB paint robots on a test fixture during commissioning</figcaption>
-</figure>
-
 <main>
+<dl class="stats">
+  <div><dt>years in robotics and automation</dt><dd>15+</dd></div><div><dt>equipment availability sustained</dt><dd>95%</dd></div><div><dt>station cycle times held</dt><dd>60s</dd></div><div><dt>labor hours a year saved on backups</dt><dd>100+</dd></div>
+</dl>
 
-<section class="wrap section" id="experience">
-  <h2>Experience</h2>
-  <p class="lede narrow">Tap a job to see the details.</p>
-
-  <details class="job">
-    <summary>
-    <div class="job-head">
-      <div><h3>Robot Specialist</h3><p class="org">BMW Manufacturing · Greer, SC</p></div>
-      <p class="dates">Feb 2023 – Present</p>
-    </div>
-    <p class="teaser">Lead programmer in the paint shop on ABB, Dürr, and Fanuc robots.</p>
-    <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-    <ul>
-      <li>Lead programmer in the paint shop on ABB, Dürr, and Fanuc robots. I handle new model programming, design changes, and day-to-day improvements.</li>
-      <li>When a robot goes down, I'm usually one of the people getting it back up. We hold <strong>95% equipment availability</strong>.</li>
-      <li>Helped hold <strong>60-second station cycle times</strong> by tightening up paths and changing the order of steps (<a href="#cycle-time">see how</a>).</li>
-      <li>Offline programming in RobotStudio, Process Simulate, and Dürr 3D Onsite. I also design and 3D print custom robot tooling.</li>
-    </ul>
-    <div class="photos three">
-      <figure><img src="img/conveyor-sensors.jpg" alt="Conveyor station with photoelectric sensors and vision hardware" loading="lazy"><figcaption>Sensor and vision station work</figcaption></figure>
-      <figure><img src="img/truprint-3000.jpg" alt="TRUMPF TruPrint 3000 metal 3D printer" loading="lazy"><figcaption>TruPrint 3000 metal 3D printer</figcaption></figure>
-      <figure class="clip"><video src="img/pvc-flat-tip.mp4" poster="img/pvc-flat-tip-poster.jpg" muted loop playsinline preload="metadata" aria-label="PVC sealer spraying from an Omni flat-tip nozzle during a pressure test"></video><figcaption>Pressure-testing PVC with an Omni flat tip</figcaption></figure>
-    </div>
-  </div>
-  </details>
-
-  <details class="job">
-    <summary>
-    <div class="job-head">
-      <div><h3>Field Service Engineer</h3><p class="org">Medtronic</p></div>
-      <p class="dates">Jan 2021 – Feb 2023</p>
-    </div>
-    <p class="teaser">Ventilator field service across a 32-account, three-state territory.</p>
-    <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-    <ul>
-      <li>Covered a <strong>32-account territory</strong> across South Carolina, western North Carolina, and east Tennessee, mostly on my own.</li>
-      <li>Installed, repaired, and upgraded Puritan Bennett 980 and 840 ventilators in hospitals, including through COVID. There was no room for mistakes.</li>
-      <li>Did engineering field changes and trained hospital biomed staff on site.</li>
-    </ul>
-    <div class="photos">
-      <figure><img src="img/pb980-shop.jpg" alt="Puritan Bennett 980 ventilators in a service shop" loading="lazy"><figcaption>PB980 ventilators in for service</figcaption></figure>
-      <figure><img src="img/field-or.jpg" alt="Mark in scrubs in a hospital operating room" loading="lazy"><figcaption>On site in the OR</figcaption></figure>
-    </div>
-  </div>
-  </details>
-
-  <details class="job">
-    <summary>
-    <div class="job-head">
-      <div><h3>Field Service Engineer</h3><p class="org">ABB</p></div>
-      <p class="dates">Nov 2017 – Dec 2020</p>
-    </div>
-    <p class="teaser">Commissioned paint and sealer robot cells, including BMW's masking plug cell and IPP4 line.</p>
-    <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-    <ul>
-      <li>Traveled to customer plants to commission new sealer and paint robot cells, from install until production took them over. That included BMW's new IPP4 paint line and the masking plug cell, and a bumper paint line at Honda.</li>
-      <li>Programmed Flex Vision and pick-and-place applications. IRC5/IRC5P controllers and IPS paint systems.</li>
-      <li>Programmed a 16-robot masking plug cell for BMW on robots and vision I'd never used before. It launched on time at a 60-second cycle and 95% plug success (<a href="#masking-plug">see the project</a>). I was named Employee of the Month for it.</li>
-      <li>Cycle time improvements, troubleshooting, and repairs on site.</li>
-    </ul>
-    <div class="photos three">
-      <figure><img src="img/paint-booth.jpg" alt="Paint booth with covered robots during a spray trial" loading="lazy"><figcaption>Paint booth trial run</figcaption></figure>
-      <figure><img src="img/ipp4-feather-duster-cell.jpg" alt="ABB robot with a feather duster tool in the IPP4 paint line at BMW" loading="lazy"><figcaption>The IPP4 feather duster cell at BMW, which I commissioned</figcaption></figure>
-      <figure><img src="img/feather-duster-cad.jpg" alt="3D model of an ABB robot holding a feather duster tool" loading="lazy"><figcaption>3D model of the feather duster robot and tool</figcaption></figure>
-    </div>
-  </div>
-  </details>
-
-  <details class="job">
-    <summary>
-    <div class="job-head">
-      <div><h3>Robot Programmer</h3><p class="org">BMW Manufacturing · Greer, SC</p></div>
-      <p class="dates">Aug 2011 – Nov 2017</p>
-    </div>
-    <p class="teaser">Paint programs for new models, and commissioning the IPP and Wax lines.</p>
-    <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-    <ul>
-      <li>Created paint programs for new models and ran paint trial bodies.</li>
-      <li>Troubleshot and corrected paint defects. Set up color tables for Bell RB1000 applicators.</li>
-      <li>Member of the commissioning team for the IPP and Wax lines.</li>
-      <li>Before programming I worked the paint line floor: repair, E-coat sanding, inspection and polish, and robot operator.</li>
-    </ul>
-    <div class="photos">
-      <figure><img src="img/paint-booth-robots.jpg" alt="Orange paint robots on both sides of an empty paint booth" loading="lazy"><figcaption>Paint robots in an empty booth</figcaption></figure>
-    </div>
-  </div>
-  </details>
-
-  <details class="job compact">
-    <summary>
-    <div class="job-head">
-      <div><h3>Diesel Technician</h3><p class="org">Morgan Corporation</p></div>
-      <p class="dates">Sep 2010 – Jul 2011</p>
-    </div>
-    <p class="teaser">Where I got my start.</p>
-    <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-    <p>Where I got my start, doing overhauls and off-site repairs and keeping downtime low.</p>
-    <div class="photos">
-      <figure><img src="img/morgan-bay.jpg" alt="A green tractor with its hood open and two heavy axles on stands in a shop bay" loading="lazy"><figcaption>My bay at Morgan, with a tractor and its axles torn down</figcaption></figure>
-    </div>
-  </div>
-  </details>
-</section>
-
-<section class="section alt" id="projects">
-  <div class="wrap">
+<section class="band" id="projects">
   <h2>Projects</h2>
-  <p class="lede narrow">A few problems I've solved. Tap one to read the whole story.</p>
-  <details class="job project" id="masking-plug">
-    <summary>
-      <h3>BMW masking plug cell</h3>
-      <p class="teaser">16 robots installing plugs in BMW car bodies, on robots and vision I'd never used. It launched on time.</p>
-      <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-  <p class="lede narrow">In 2018 ABB put me on a 16-robot cell at BMW that puts masking plugs into the car bodies. I was a paint guy, and I'd never programmed these robots or this vision system. We launched on time anyway.</p>
-  <div class="spot-stats">
-    <div><span class="num">16</span><span class="lbl">robots in the cell</span></div>
-    <div><span class="num">60s</span><span class="lbl">cycle time</span></div>
-    <div><span class="num">95%</span><span class="lbl">plug success rate</span></div>
-    <div><span class="num">On time</span><span class="lbl">hit the launch date</span></div>
-  </div>
-  <div class="spot-grid">
-    <div class="spot"><h4>The problem</h4><p>The plugs only seat if you're right on the hole, and the body could shift a little while the robots pushed on it. Just driving the plug straight in would miss or seat it badly.</p></div>
-    <div class="spot"><h4>What I did</h4><p>I learned it on site from ABB's manuals, a lot of trial and error, and BMW's people. I set up robots on opposite sides of the body to push at the same time, so they held the body still. Then I watched how the line workers put plugs in by hand and copied their motion into the robot paths with RelTool offsets.</p></div>
-    <div class="spot"><h4>The result</h4><p>It launched on the date at a 60-second cycle and 95% plug success. Most of the misses came from plugs jamming on the feed conveyor, not the robots putting them in. ABB named me Field Service Employee of the Month.</p></div>
-  </div>
-  <blockquote class="quote">
-    <p>&ldquo;Mark has performed above expectations and has excelled throughout. Mark has been instrumental in the success of the Masking Plug project.&rdquo;</p>
-    <cite>Director of Field Services &amp; Technical Support, ABB. Employee of the Month award, June 2018</cite>
-  </blockquote>
-  <p class="narrow lesson">If I did it again, I'd go stand with the line workers on day one. The way they did it by hand ended up being the key to the whole thing.</p>
-  <p class="narrow lesson">BMW posted about the cell on LinkedIn in November 2018. The robots put in about 61,000 plugs a day, work that used to be hard on people's shoulders, necks, and hands. <a href="https://www.linkedin.com/feed/update/urn:li:activity:6467834112106389504/" target="_blank" rel="noopener">Here's BMW's post</a>, and it's still on their <a href="https://www.bmwgroup-werke.com/spartanburg/en/our-plant.html" target="_blank" rel="noopener">Spartanburg plant page</a>.</p>
+  <article class="lead" id="masking-plug">
+    <div class="leadtop"><figure><img src="img/abb-robot-cell.jpg" alt="ABB paint robots positioned around a test fixture in a paint booth"><figcaption>ABB paint robots on a test fixture during commissioning</figcaption></figure>
+    <div><h3>BMW masking plug cell</h3><p class="lede narrow">In 2018 ABB put me on a 16-robot cell at BMW that puts masking plugs into the car bodies. I was a paint guy, and I'd never programmed these robots or this vision system. We launched on time anyway.</p>
+    <dl class="nums"><div><dt>robots in the cell</dt><dd>16</dd></div><div><dt>cycle time</dt><dd>60s</dd></div><div><dt>plug success rate</dt><dd>95%</dd></div><div><dt>hit the launch date</dt><dd>On time</dd></div></dl></div></div>
+    <div class="body"><div class="spot-grid">
+<div class="spot"><h4>The problem</h4><p>The plugs only seat if you're right on the hole, and the body could shift a little while the robots pushed on it. Just driving the plug straight in would miss or seat it badly.</p></div>
+<div class="spot"><h4>What I did</h4><p>I learned it on site from ABB's manuals, a lot of trial and error, and BMW's people. I set up robots on opposite sides of the body to push at the same time, so they held the body still. Then I watched how the line workers put plugs in by hand and copied their motion into the robot paths with RelTool offsets.</p></div>
+<div class="spot"><h4>The result</h4><p>It launched on the date at a 60-second cycle and 95% plug success. Most of the misses came from plugs jamming on the feed conveyor, not the robots putting them in. ABB named me Field Service Employee of the Month.</p></div>
 </div>
-  </details>
-  <details class="job project" id="case-comms">
-    <summary>
-      <h3>A month of comms drops</h3>
-      <p class="teaser">A sealer robot kept losing comms. Everyone blamed the board, but it was a cheap network switch.</p>
-      <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-    <p class="lede narrow">We had a sealer robot that kept losing comms between the IRC5 and the process board. It had been going on for about a month and getting worse.</p>
-    <div class="spot-grid">
-      <div class="spot"><h4>The problem</h4><p>Maintenance had been on it for weeks and was about ready to call ABB in. Their plan was to replace the board, but nobody knew how to move the config over to a new one, so they called me in on my day off.</p></div>
-      <div class="spot"><h4>What I did</h4><p>I wanted to know where the problem was before I swapped anything. The HMI never lost its data, so I knew it was on the controller's network side. I watched the drops in RobotStudio and checked the board's link status and boot log, and the board looked fine. The next time it dropped, I power-cycled just the internal LAN switch and comms came right back.</p></div>
-      <div class="spot"><h4>The proof</h4><p>Maintenance wanted proof before they closed it out, which was fair. I put the bad switch in the controls cabinet on our offline cell, where three robots talk to a PLC. Within a day it dropped all the comms there too. So we swapped a cheap switch instead of the board, and never had to call ABB.</p></div>
-    </div>
-    <p class="narrow lesson">Intermittent problems will fool you. I try to prove where it is before I start throwing parts at it.</p>
-  </div>
-  </details>
-  <details class="job project" id="case-backups">
-    <summary>
-      <h3>Automating robot backups</h3>
-      <p class="teaser">Automating weekly backups for about 40 ABB robots. Over 100 hours a year back.</p>
-      <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-  <p class="lede narrow">Every Sunday, two of our programmers spent about an hour each backing up around 40 ABB robots by hand. So I automated it.</p>
-  <div class="spot-stats">
-    <div><span class="num">~40</span><span class="lbl">robots covered</span></div>
-    <div><span class="num">0</span><span class="lbl">people needed on Sundays</span></div>
-    <div><span class="num">100+</span><span class="lbl">labor hours saved a year</span></div>
-    <div><span class="num">3</span><span class="lbl">restore points kept on each robot</span></div>
-  </div>
-  <div class="spot-grid">
-    <div class="spot"><h4>How it worked before</h4><p>Someone had to go robot to robot every Sunday and pull the backups by hand. Two people, about an hour each, every week.</p></div>
-    <div class="spot"><h4>What I built</h4><p>Each controller now takes its own backup at a set time on Sunday. Then a WinSCP script on the HMI pulls every backup over FTP into that robot's folder on the network and checks that it got there. Only after that does it delete the oldest backup on the robot, so each one keeps its three newest. The passwords are in a separate file, not in the script.</p></div>
-    <div class="spot"><h4>The result</h4><p>Nobody has to do it by hand anymore. That's over 100 hours a year back, and every robot gets a good backup every week.</p></div>
-  </div>
-  <h4 class="code-title">The code</h4>
-  <p class="narrow">It's a PowerShell script I wrote on my own laptop and tested at work. It reads a list of robots, pings each one, pulls the newest backup over FTP, and files it on the network by year and month. If a robot is offline it skips it and keeps going, and at the end it logs what downloaded, what was offline and what failed. This is the part I cared about most. It never deletes anything off the robot until the new backup is safe on the network.</p>
-  <pre class="code"><code># Cleanup only runs after a successful download (or already-current), so it is safe to delete.
+<blockquote class="quote">
+<p>“Mark has performed above expectations and has excelled throughout. Mark has been instrumental in the success of the Masking Plug project.”</p>
+<cite>Director of Field Services &amp; Technical Support, ABB. Employee of the Month award, June 2018</cite>
+</blockquote>
+<p class="narrow lesson">If I did it again, I'd go stand with the line workers on day one. The way they did it by hand ended up being the key to the whole thing.</p>
+<p class="narrow lesson">BMW posted about the cell on LinkedIn in November 2018. The robots put in about 61,000 plugs a day, work that used to be hard on people's shoulders, necks, and hands. <a href="https://www.linkedin.com/feed/update/urn:li:activity:6467834112106389504/" rel="noopener" target="_blank">Here's BMW's post</a>, and it's still on their <a href="https://www.bmwgroup-werke.com/spartanburg/en/our-plant.html" rel="noopener" target="_blank">Spartanburg plant page</a>.</p></div>
+  </article>
+  <div class="projs"><details class="proj" id="case-comms"><summary><span class="cov teal"><b>1 bad switch</b><i>after a month of blaming the board</i></span><h3>A month of comms drops</h3><p>A sealer robot kept losing comms. Everyone blamed the board, but it was a cheap network switch.</p><span class="more"><span class="show">Read the story</span><span class="hide">Close</span></span></summary>
+<div class="body"><p class="lede narrow">We had a sealer robot that kept losing comms between the IRC5 and the process board. It had been going on for about a month and getting worse.</p>
+<div class="spot-grid">
+<div class="spot"><h4>The problem</h4><p>Maintenance had been on it for weeks and was about ready to call ABB in. Their plan was to replace the board, but nobody knew how to move the config over to a new one, so they called me in on my day off.</p></div>
+<div class="spot"><h4>What I did</h4><p>I wanted to know where the problem was before I swapped anything. The HMI never lost its data, so I knew it was on the controller's network side. I watched the drops in RobotStudio and checked the board's link status and boot log, and the board looked fine. The next time it dropped, I power-cycled just the internal LAN switch and comms came right back.</p></div>
+<div class="spot"><h4>The proof</h4><p>Maintenance wanted proof before they closed it out, which was fair. I put the bad switch in the controls cabinet on our offline cell, where three robots talk to a PLC. Within a day it dropped all the comms there too. So we swapped a cheap switch instead of the board, and never had to call ABB.</p></div>
+</div>
+<p class="narrow lesson">Intermittent problems will fool you. I try to prove where it is before I start throwing parts at it.</p></div></details>
+<details class="proj" id="case-backups"><summary><span class="cov orange"><b>100+ hours</b><i>a year we got back</i></span><h3>Automating robot backups</h3><p>Automating weekly backups for about 40 ABB robots. Over 100 hours a year back.</p><span class="more"><span class="show">Read the story</span><span class="hide">Close</span></span></summary>
+<div class="body"><p class="lede narrow">Every Sunday, two of our programmers spent about an hour each backing up around 40 ABB robots by hand. So I automated it.</p>
+<div class="spot-stats">
+<div><span class="num">~40</span><span class="lbl">robots covered</span></div>
+<div><span class="num">0</span><span class="lbl">people needed on Sundays</span></div>
+<div><span class="num">100+</span><span class="lbl">labor hours saved a year</span></div>
+<div><span class="num">3</span><span class="lbl">restore points kept on each robot</span></div>
+</div>
+<div class="spot-grid">
+<div class="spot"><h4>How it worked before</h4><p>Someone had to go robot to robot every Sunday and pull the backups by hand. Two people, about an hour each, every week.</p></div>
+<div class="spot"><h4>What I built</h4><p>Each controller now takes its own backup at a set time on Sunday. Then a WinSCP script on the HMI pulls every backup over FTP into that robot's folder on the network and checks that it got there. Only after that does it delete the oldest backup on the robot, so each one keeps its three newest. The passwords are in a separate file, not in the script.</p></div>
+<div class="spot"><h4>The result</h4><p>Nobody has to do it by hand anymore. That's over 100 hours a year back, and every robot gets a good backup every week.</p></div>
+</div>
+<h4 class="code-title">The code</h4>
+<p class="narrow">It's a PowerShell script I wrote on my own laptop and tested at work. It reads a list of robots, pings each one, pulls the newest backup over FTP, and files it on the network by year and month. If a robot is offline it skips it and keeps going, and at the end it logs what downloaded, what was offline and what failed. This is the part I cared about most. It never deletes anything off the robot until the new backup is safe on the network.</p>
+<pre class="code"><code># Cleanup only runs after a successful download (or already-current), so it is safe to delete.
 if ($backupFolders.Count -gt $KeepOnRobot) {
     $toDelete = $backupFolders | Select-Object -Skip $KeepOnRobot
     foreach ($old in $toDelete) {
-        Write-Log &quot;$RobotName - Deleting old backup from controller: $($old.Name)&quot;
-        $session.RemoveFiles(&quot;$RemoteBackupParent/$($old.Name)&quot;) | Out-Null
+        Write-Log "$RobotName - Deleting old backup from controller: $($old.Name)"
+        $session.RemoveFiles("$RemoteBackupParent/$($old.Name)") | Out-Null
     }
 }</code></pre>
-  <p class="narrow">The robots start their own backups with a small RAPID module I wrote. This one's from our offline cell, where it runs on Saturdays. It waits until there's no job running and none queued for five straight minutes, so it never kicks off during a short gap between cars. Then it fires the backup and saves the date so it only runs once.</p>
-  <pre class="code"><code>IF Timer&gt;=300 AND JobInProgress=0 AND JobPending=0 THEN
+<p class="narrow">The robots start their own backups with a small RAPID module I wrote. This one's from our offline cell, where it runs on Saturdays. It waits until there's no job running and none queued for five straight minutes, so it never kicks off during a short gap between cars. Then it fires the backup and saves the date so it only runs once.</p>
+<pre class="code"><code>IF Timer&gt;=300 AND JobInProgress=0 AND JobPending=0 THEN
     ! 5 minutes of no JobInProgress and no JobPending means production
     ! is genuinely stopped (normal cycle time is 60 sec - a 5 min idle
     ! window will never occur during a running shift, only a stopped line).
     PulseDO\PLength:=0.2, doBackup;
     dateSaved:=CDate();
     Backup_Complete:=TRUE;</code></pre>
-  <p class="narrow lesson"><a href="code/ABB-BackupTransfer.ps1" download>Download the full script</a> and an <a href="code/robots.example.csv" download>example robot list</a>, the <a href="code/AutoBackup.mod" download>RAPID module</a>, or see it all <a href="https://github.com/markmatheson/ABB-robot-Backup-script" target="_blank" rel="noopener">on GitHub</a>. I swapped the real paths, robot names and logins for made-up ones.</p>
+<p class="narrow lesson"><a download="" href="code/ABB-BackupTransfer.ps1">Download the full script</a> and an <a download="" href="code/robots.example.csv">example robot list</a>, the <a download="" href="code/AutoBackup.mod">RAPID module</a>, or see it all <a href="https://github.com/markmatheson/ABB-robot-Backup-script" rel="noopener" target="_blank">on GitHub</a>. I swapped the real paths, robot names and logins for made-up ones.</p></div></details>
+<details class="proj" id="custom-nozzle"><summary><span class="cov pic"><img src="img/nozzle-process-simulate.jpg" alt="" loading="lazy"></span><h3>New nozzle design for the G66 launch</h3><p>A new model launched with a different hatch, and none of our nozzles could reach the seam. So I designed one.</p><span class="more"><span class="show">Read the story</span><span class="hide">Close</span></span></summary>
+<div class="body"><p class="lede narrow">For a new model launch, the hatch was different and we needed to hit a seam that none of our nozzles could reach. So I made one that could.</p>
+<div class="spot-grid">
+<div class="spot"><h4>The problem</h4><p>We got the new CAD data in, and while we were programming it offline we found one seam on the hatch that our current nozzle couldn't reach.</p></div>
+<div class="spot"><h4>What I did</h4><p>I designed a custom nozzle in Fusion. I printed the first one in plastic on a Bambu Lab to check the fit, since that's cheaper and faster. Then I printed the real one on our metal 3D printer.</p></div>
+<div class="spot"><h4>The result</h4><p>I ran a test program with it in the offline cell to dial in the pressure we needed. Once that was right, we added it to the robots on the line.</p></div>
 </div>
-  </details>
-  <details class="job project" id="custom-nozzle">
-    <summary>
-      <h3>New nozzle design for the G66 launch</h3>
-      <p class="teaser">A new model launched with a different hatch, and none of our nozzles could reach the seam. So I designed one.</p>
-      <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-  <p class="lede narrow">For a new model launch, the hatch was different and we needed to hit a seam that none of our nozzles could reach. So I made one that could.</p>
-  <div class="spot-grid">
-    <div class="spot"><h4>The problem</h4><p>We got the new CAD data in, and while we were programming it offline we found one seam on the hatch that our current nozzle couldn't reach.</p></div>
-    <div class="spot"><h4>What I did</h4><p>I designed a custom nozzle in Fusion. I printed the first one in plastic on a Bambu Lab to check the fit, since that's cheaper and faster. Then I printed the real one on our metal 3D printer.</p></div>
-    <div class="spot"><h4>The result</h4><p>I ran a test program with it in the offline cell to dial in the pressure we needed. Once that was right, we added it to the robots on the line.</p></div>
-  </div>
-  <div class="photos one">
-    <figure><img src="img/nozzle-trial-beads.jpg" alt="Plastic prototype nozzle and metal printed nozzle lying on foil next to test beads, with handwritten notes" loading="lazy"><figcaption>The plastic prototype, the metal nozzle, and the test beads I ran to dial in the pressure</figcaption></figure>
-  </div>
-  <div class="photos fit">
-    <figure class="spin"><video src="img/nozzle-spin.mp4" poster="img/nozzle-spin-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="The custom nozzle slowly rotating, showing the bent tip and the two-hole mounting base"></video><figcaption>The nozzle I designed in Fusion</figcaption></figure>
-    <figure><img src="img/nozzle-process-simulate.jpg" alt="Simulation view of an orange paint robot wrist with the custom nozzle mounted on the tool" loading="lazy"><figcaption>The nozzle on the robot in Process Simulate</figcaption></figure>
-  </div>
+<div class="photos one">
+<figure><img alt="Plastic prototype nozzle and metal printed nozzle lying on foil next to test beads, with handwritten notes" loading="lazy" src="img/nozzle-trial-beads.jpg"/><figcaption>The plastic prototype, the metal nozzle, and the test beads I ran to dial in the pressure</figcaption></figure>
 </div>
-  </details>
-  <details class="job project" id="vision">
-    <summary>
-      <h3>Robot vision</h3>
-      <p class="teaser">A new car had a hole inside a hole. I taught the vision system a new task to find the right one.</p>
-      <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-  <p class="lede narrow">When we launch new cars, some of the holes are tricky enough that I have to teach the vision system a new task for them.</p>
-  <div class="spot-grid">
-    <div class="spot"><h4>The problem</h4><p>One time we had a hole inside a hole. The tasks we already had weren't made for that.</p></div>
-    <div class="spot"><h4>What I did</h4><p>I taught a new task for that hole and masked out the inside one.</p></div>
-    <div class="spot"><h4>The result</h4><p>Now I call that task from the robot program, so it finds the hole on that model more repeatably and accurately.</p></div>
-  </div>
-  <div class="photos one">
-    <figure><img src="img/flexvision.jpg" alt="ABB FlexVision on a cabinet screen with two camera views locked onto a hole and a list of locate and inspect tasks" loading="lazy"><figcaption>FlexVision with both cameras locked onto a hole</figcaption></figure>
-    <figure><img src="img/cognex-gige.jpg" alt="Cognex GigE Vision configuration tool showing camera network connections and settings" loading="lazy"><figcaption>Setting up the camera network in Cognex's GigE tool</figcaption></figure>
-  </div>
+<div class="photos fit">
+<figure class="spin"><video aria-label="The custom nozzle slowly rotating, showing the bent tip and the two-hole mounting base" autoplay="" loop="" muted="" playsinline="" poster="img/nozzle-spin-poster.jpg" preload="metadata" src="img/nozzle-spin.mp4"></video><figcaption>The nozzle I designed in Fusion</figcaption></figure>
+<figure><img alt="Simulation view of an orange paint robot wrist with the custom nozzle mounted on the tool" loading="lazy" src="img/nozzle-process-simulate.jpg"/><figcaption>The nozzle on the robot in Process Simulate</figcaption></figure>
+</div></div></details>
+<details class="proj" id="vision"><summary><span class="cov pic"><img src="img/flexvision.jpg" alt="" loading="lazy"></span><h3>Robot vision</h3><p>A new car had a hole inside a hole. I taught the vision system a new task to find the right one.</p><span class="more"><span class="show">Read the story</span><span class="hide">Close</span></span></summary>
+<div class="body"><p class="lede narrow">When we launch new cars, some of the holes are tricky enough that I have to teach the vision system a new task for them.</p>
+<div class="spot-grid">
+<div class="spot"><h4>The problem</h4><p>One time we had a hole inside a hole. The tasks we already had weren't made for that.</p></div>
+<div class="spot"><h4>What I did</h4><p>I taught a new task for that hole and masked out the inside one.</p></div>
+<div class="spot"><h4>The result</h4><p>Now I call that task from the robot program, so it finds the hole on that model more repeatably and accurately.</p></div>
 </div>
-  </details>
-  <details class="job project" id="robview-screens">
-    <summary>
-      <h3>Custom RobView screens</h3>
-      <p class="teaser">Building my own screens to control and troubleshoot a robot cell.</p>
-      <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-  <p class="lede narrow">RobView lets you build your own user screens. You can take pretty much any tag on the robot side and make a screen for it.</p>
-  <div class="spot-grid">
-    <div class="spot"><h4>What they're for</h4><p>I made screens that help us control and troubleshoot the robot cell.</p></div>
-    <div class="spot"><h4>How they work</h4><p>The buttons are tied to bools in the robot program, so pressing one changes what the program does. I pick the signals and variables I want and bind them to buttons, lights or a live trend.</p></div>
-    <div class="spot"><h4>The doser screen</h4><p>I built this one to show both dosers live: fill levels, pressures, material temp, the valves, and the enable buttons. It's all custom.</p></div>
-  </div>
-  <div class="photos one">
-    <figure><img src="img/robview-doser-screen.jpg" alt="RobView screen in run mode showing two dosers with fill levels, pressures, valves and enable buttons" loading="lazy"><figcaption>The doser screen I built, running on the line</figcaption></figure>
-    <figure><img src="img/robview-screen-editor.png" alt="RobView screen editor with a TCP speed trend, on/off buttons, and the dialog for binding robot tags" loading="lazy"><figcaption>Building a screen in RobView and binding it to robot tags. Network details blurred.</figcaption></figure>
-  </div>
+<div class="photos one">
+<figure><img alt="ABB FlexVision on a cabinet screen with two camera views locked onto a hole and a list of locate and inspect tasks" loading="lazy" src="img/flexvision.jpg"/><figcaption>FlexVision with both cameras locked onto a hole</figcaption></figure>
+<figure><img alt="Cognex GigE Vision configuration tool showing camera network connections and settings" loading="lazy" src="img/cognex-gige.jpg"/><figcaption>Setting up the camera network in Cognex's GigE tool</figcaption></figure>
+</div></div></details>
+<details class="proj" id="robview-screens"><summary><span class="cov pic"><img src="img/robview-doser-screen.jpg" alt="" loading="lazy"></span><h3>Custom RobView screens</h3><p>Building my own screens to control and troubleshoot a robot cell.</p><span class="more"><span class="show">Read the story</span><span class="hide">Close</span></span></summary>
+<div class="body"><p class="lede narrow">RobView lets you build your own user screens. You can take pretty much any tag on the robot side and make a screen for it.</p>
+<div class="spot-grid">
+<div class="spot"><h4>What they're for</h4><p>I made screens that help us control and troubleshoot the robot cell.</p></div>
+<div class="spot"><h4>How they work</h4><p>The buttons are tied to bools in the robot program, so pressing one changes what the program does. I pick the signals and variables I want and bind them to buttons, lights or a live trend.</p></div>
+<div class="spot"><h4>The doser screen</h4><p>I built this one to show both dosers live: fill levels, pressures, material temp, the valves, and the enable buttons. It's all custom.</p></div>
 </div>
-  </details>
-  <details class="job project" id="cycle-time">
-    <summary>
-      <h3>How I cut cycle time</h3>
-      <p class="teaser">Overlapping steps that don't depend on each other, with an example from a sealer robot.</p>
-      <span class="more"><span class="show">Show details</span><span class="hide">Hide details</span></span>
-    </summary>
-    <div class="job-body">
-    <p class="lede narrow">A lot of cycle time gets wasted waiting. The robot finishes one thing, and only then does the next thing start. If a step doesn't really need the one before it to finish, it can start early.</p>
-    <p class="narrow">Here's one I did on a sealer robot. The program did a tool change, moved to ready, fired the vision system, then calculated the corrections. But vision doesn't need the robot at ready to measure the car. So I moved it up, and now vision fires and the corrections get calculated <em>while the robot is still doing its tool change</em>. By the time it gets to ready, the offsets are already there.</p>
-
-    <div class="diagram" role="img" aria-label="Animated diagram: the same steps run one at a time versus overlapped. The overlapped version starts sealing sooner, saving time every cycle.">
-      <svg viewBox="0 0 720 240" xmlns="http://www.w3.org/2000/svg">
-        <text class="d-label" x="0" y="22">Before: one step at a time</text>
-        <g class="bar" data-x="0" data-w="250"><rect class="d-a" x="0" y="34" width="250" height="34" rx="4"/><text class="d-t" x="12" y="56">Tool change</text></g>
-        <g class="bar" data-x="254" data-w="90"><rect class="d-b" x="254" y="34" width="90" height="34" rx="4"/><text class="d-t" x="264" y="56">To ready</text></g>
-        <g class="bar" data-x="348" data-w="130"><rect class="d-c" x="348" y="34" width="130" height="34" rx="4"/><text class="d-t" x="360" y="56">Vision</text></g>
-        <g class="bar" data-x="482" data-w="110"><rect class="d-c" x="482" y="34" width="110" height="34" rx="4"/><text class="d-t" x="494" y="56">Corrections</text></g>
-        <g class="bar" data-x="596" data-w="124"><rect class="d-p" x="596" y="34" width="124" height="34" rx="4"/><text class="d-t inv" x="608" y="56">Seal →</text></g>
-
-        <text class="d-label" x="0" y="112">After: independent steps overlap</text>
-        <g class="bar" data-x="0" data-w="250"><rect class="d-a" x="0" y="124" width="250" height="34" rx="4"/><text class="d-t" x="12" y="146">Tool change</text></g>
-        <g class="bar" data-x="0" data-w="130"><rect class="d-c" x="0" y="162" width="130" height="30" rx="4"/><text class="d-t" x="12" y="180">Vision</text></g>
-        <g class="bar" data-x="134" data-w="110"><rect class="d-c" x="134" y="162" width="110" height="30" rx="4"/><text class="d-t" x="146" y="180">Corrections</text></g>
-        <g class="bar" data-x="254" data-w="90"><rect class="d-b" x="254" y="124" width="90" height="34" rx="4"/><text class="d-t" x="264" y="146">To ready</text></g>
-        <g class="bar" data-x="348" data-w="124"><rect class="d-p" x="348" y="124" width="124" height="34" rx="4"/><text class="d-t inv" x="360" y="146">Seal →</text></g>
-
-        <g class="fin">
-          <line class="d-guide" x1="348" y1="70" x2="348" y2="232"/>
-          <line class="d-guide" x1="596" y1="70" x2="596" y2="232"/>
-          <line class="d-save" x1="352" y1="226" x2="592" y2="226"/>
-          <text class="d-save-t" x="472" y="216" text-anchor="middle">time saved, every cycle</text>
-        </g>
-        <line class="d-head" x1="0" y1="28" x2="0" y2="198"/>
-      </svg>
-      <div class="diagram-foot">
-        <p class="caption">Illustrative, not to scale. Saving a few seconds per cycle compounds into hours of production.</p>
-        <button class="replay" type="button" hidden>&#9654; Replay</button>
-      </div>
-    </div>
-  </div>
-  </details>
-  </div>
+<div class="photos one">
+<figure><img alt="RobView screen in run mode showing two dosers with fill levels, pressures, valves and enable buttons" loading="lazy" src="img/robview-doser-screen.jpg"/><figcaption>The doser screen I built, running on the line</figcaption></figure>
+<figure><img alt="RobView screen editor with a TCP speed trend, on/off buttons, and the dialog for binding robot tags" loading="lazy" src="img/robview-screen-editor.png"/><figcaption>Building a screen in RobView and binding it to robot tags. Network details blurred.</figcaption></figure>
+</div></div></details>
+<details class="proj" id="cycle-time"><summary><span class="cov bars" aria-hidden="true"><s style="width:42%"></s><s style="width:22%;margin-left:42%"></s><s class="v" style="width:36%"></s><s class="g" style="width:36%;margin-left:64%"></s></span><h3>How I cut cycle time</h3><p>Overlapping steps that don't depend on each other, with an example from a sealer robot.</p><span class="more"><span class="show">Read the story</span><span class="hide">Close</span></span></summary>
+<div class="body"><p class="lede narrow">A lot of cycle time gets wasted waiting. The robot finishes one thing, and only then does the next thing start. If a step doesn't really need the one before it to finish, it can start early.</p>
+<p class="narrow">Here's one I did on a sealer robot. The program did a tool change, moved to ready, fired the vision system, then calculated the corrections. But vision doesn't need the robot at ready to measure the car. So I moved it up, and now vision fires and the corrections get calculated <em>while the robot is still doing its tool change</em>. By the time it gets to ready, the offsets are already there.</p>
+<div aria-label="Animated diagram: the same steps run one at a time versus overlapped. The overlapped version starts sealing sooner, saving time every cycle." class="diagram" role="img">
+<svg viewbox="0 0 720 240" xmlns="http://www.w3.org/2000/svg">
+<text class="d-label" x="0" y="22">Before: one step at a time</text>
+<g class="bar" data-w="250" data-x="0"><rect class="d-a" height="34" rx="4" width="250" x="0" y="34"></rect><text class="d-t" x="12" y="56">Tool change</text></g>
+<g class="bar" data-w="90" data-x="254"><rect class="d-b" height="34" rx="4" width="90" x="254" y="34"></rect><text class="d-t" x="264" y="56">To ready</text></g>
+<g class="bar" data-w="130" data-x="348"><rect class="d-c" height="34" rx="4" width="130" x="348" y="34"></rect><text class="d-t" x="360" y="56">Vision</text></g>
+<g class="bar" data-w="110" data-x="482"><rect class="d-c" height="34" rx="4" width="110" x="482" y="34"></rect><text class="d-t" x="494" y="56">Corrections</text></g>
+<g class="bar" data-w="124" data-x="596"><rect class="d-p" height="34" rx="4" width="124" x="596" y="34"></rect><text class="d-t inv" x="608" y="56">Seal →</text></g>
+<text class="d-label" x="0" y="112">After: independent steps overlap</text>
+<g class="bar" data-w="250" data-x="0"><rect class="d-a" height="34" rx="4" width="250" x="0" y="124"></rect><text class="d-t" x="12" y="146">Tool change</text></g>
+<g class="bar" data-w="130" data-x="0"><rect class="d-c" height="30" rx="4" width="130" x="0" y="162"></rect><text class="d-t" x="12" y="180">Vision</text></g>
+<g class="bar" data-w="110" data-x="134"><rect class="d-c" height="30" rx="4" width="110" x="134" y="162"></rect><text class="d-t" x="146" y="180">Corrections</text></g>
+<g class="bar" data-w="90" data-x="254"><rect class="d-b" height="34" rx="4" width="90" x="254" y="124"></rect><text class="d-t" x="264" y="146">To ready</text></g>
+<g class="bar" data-w="124" data-x="348"><rect class="d-p" height="34" rx="4" width="124" x="348" y="124"></rect><text class="d-t inv" x="360" y="146">Seal →</text></g>
+<g class="fin">
+<line class="d-guide" x1="348" x2="348" y1="70" y2="232"></line>
+<line class="d-guide" x1="596" x2="596" y1="70" y2="232"></line>
+<line class="d-save" x1="352" x2="592" y1="226" y2="226"></line>
+<text class="d-save-t" text-anchor="middle" x="472" y="216">time saved, every cycle</text>
+</g>
+<line class="d-head" x1="0" x2="0" y1="28" y2="198"></line>
+</svg>
+<div class="diagram-foot">
+<p class="caption">Illustrative, not to scale. Saving a few seconds per cycle compounds into hours of production.</p>
+<button class="replay" hidden="" type="button">▶ Replay</button>
+</div>
+</div></div></details>
+</div>
 </section>
 
-<section class="wrap section" id="skills">
-  <h2>Skills</h2>
-  <div class="skills-grid">
-    <div class="skill-list">
-      <div class="skill"><h4>Troubleshooting &amp; root cause</h4><p>Robots, electrical, mechanical, and fluid and pneumatic systems, usually with the line down and people waiting.</p></div>
-      <div class="skill"><h4>Launch &amp; commissioning</h4><p>New robot cells (sealer, paint, pick &amp; place), BMW IPP and Wax lines, customer-site installs.</p></div>
-      <div class="skill"><h4>Continuous improvement</h4><p>Cutting cycle time, fixing repeat downtime and quality defects, and following issues until they're actually closed.</p></div>
-      <div class="skill"><h4>Controls &amp; networks</h4><p>Remote I/O, PROFINET couplers, the robot side of the PLC handshake, and plant network troubleshooting. I'm learning Siemens TIA Portal now.</p></div>
-      <div class="skill"><h4>Safety</h4><p>ABB SafeMove 2 trained, lockout/tagout every day (trained at BMW and ABB), e-stops and safety circuits.</p></div>
-      <div class="skill"><h4>Documentation &amp; training</h4><p>Writing procedures, doing engineering field changes, and training customers on site.</p></div>
-    </div>
-    <figure class="feature"><img src="img/robotstudio.jpg" alt="ABB RobotStudio simulation showing a robot and tool geometry" loading="lazy"><figcaption>Offline programming in ABB RobotStudio</figcaption></figure>
-  </div>
-
-  <div class="photos">
-    <figure><img src="img/plc-training-stand.jpg" alt="PLC training stand with Siemens PLCs, network switches, and remote I/O on a pegboard" loading="lazy"><figcaption>The PLC training stand at work, where I&#39;m learning TIA Portal</figcaption></figure>
-    <figure><img src="img/siemens-et200s.jpg" alt="Siemens ET 200S remote I/O with PROFIsafe safety modules" loading="lazy"><figcaption>Siemens ET 200S with PROFIsafe safety I/O on the stand</figcaption></figure>
-  </div>
-
-  <h3 class="sub">Software I use</h3>
-  <div class="sw-grid">
-    <div class="skill"><h4>ABB RobotStudio / RAPID</h4><p>Offline programming, plus path and cycle time work before I touch the real robot.</p></div>
-    <div class="skill"><h4>Siemens Process Simulate</h4><p>Simulating and programming robot cells offline.</p></div>
-    <div class="skill"><h4>Dürr 3D Onsite</h4><p>Offline paint programming for Dürr robots.</p></div>
-    <div class="skill"><h4>ABB RobView</h4><p>Building operator screens and dashboards for the paint robots.</p></div>
-    <div class="skill"><h4>ABB Flex Vision, ISRA Vision, VMT</h4><p>Setting up and troubleshooting the vision systems that guide the robots.</p></div>
-    <div class="skill"><h4>Siemens TIA Portal</h4><p>Learning it now on the training stand.</p></div>
-    <div class="skill"><h4>Autodesk Fusion, Bambu Studio</h4><p>Designing custom robot tooling and fixtures, then 3D printing them.</p></div>
-    <div class="skill"><h4>Claude and Claude Code</h4><p>I use AI every day to help write and debug scripts, like the robot backup script, and to run my homelab. I decide how it should work, and I test everything before it goes anywhere near production.</p></div>
-    <div class="skill"><h4>WinSCP, FileZilla</h4><p>Moving programs and backups on and off the robots, including the automated weekly backups.</p></div>
-  </div>
-
-  <h3 class="sub">Certifications &amp; training</h3>
-  <div class="certs-grid">
-    <ul class="chips">
-      <li>ABB IRC5 Programming II (2020)</li><li>ABB SafeMove Pro (2019)</li><li>ABB Flex Vision (2019)</li>
-      <li>ABB IRC5P Electrical Service (2018)</li><li>ABB RobotStudio I (2018)</li><li>ABB IRC5P Integrated Process Solution (2018)</li>
-      <li>Fanuc DispenseTool Operation &amp; Programming (2017)</li>
-      <li>Medtronic Puritan Bennett 980 Ventilator Service (2021)</li><li>Medtronic Puritan Bennett 840 Ventilator Service (2021)</li><li>CCNA (in progress)</li>
-      <li>Associate Degree, Management &amp; Diesel Technology (WyoTech)</li>
-    </ul>
-    <figure class="small"><img src="img/fanuc-training.jpg" alt="Mark at Fanuc training holding a stack of course manuals" loading="lazy"><figcaption>At Fanuc training with the course manuals</figcaption></figure>
-  </div>
-
-  <div class="photos three fit certs-photos">
-    <figure><a href="img/certs/medtronic-pb980-2021.jpg"><img src="img/certs/medtronic-pb980-2021.jpg" alt="Medtronic certificate of completion, Puritan Bennett 980 Ventilator Service Seminar, February 2021" loading="lazy"></a><figcaption>Medtronic PB 980 Ventilator Service, 2021</figcaption></figure>
-    <figure><a href="img/certs/medtronic-pb840-2021.jpg"><img src="img/certs/medtronic-pb840-2021.jpg" alt="Medtronic certificate of completion, Puritan Bennett 840 Ventilator Service Seminar, May 2021" loading="lazy"></a><figcaption>Medtronic PB 840 Ventilator Service, 2021</figcaption></figure>
-    <figure><a href="img/certs/abb-irc5-programming-2-2020.jpg"><img src="img/certs/abb-irc5-programming-2-2020.jpg" alt="ABB Robotics Training certificate, US425 IRC5 Programming II, January 2020" loading="lazy"></a><figcaption>ABB IRC5 Programming II, 2020</figcaption></figure>
-    <figure><a href="img/certs/abb-safemove-pro-2019.jpg"><img src="img/certs/abb-safemove-pro-2019.jpg" alt="ABB Robotics Training certificate, SafeMove Pro, March 2019" loading="lazy"></a><figcaption>ABB SafeMove Pro, 2019</figcaption></figure>
-    <figure><a href="img/certs/abb-flexvision-2019.jpg"><img src="img/certs/abb-flexvision-2019.jpg" alt="ABB Robotics Training certificate, Flexvision, March 2019" loading="lazy"></a><figcaption>ABB Flex Vision, 2019</figcaption></figure>
-    <figure><a href="img/certs/abb-irc5p-electrical-2018.jpg"><img src="img/certs/abb-irc5p-electrical-2018.jpg" alt="ABB Robotics Training certificate, IRC5P Electrical Service, December 2018" loading="lazy"></a><figcaption>ABB IRC5P Electrical Service, 2018</figcaption></figure>
-    <figure><a href="img/certs/abb-robotstudio-1-2018.jpg"><img src="img/certs/abb-robotstudio-1-2018.jpg" alt="ABB Robotics Training certificate, RobotStudio I, May 2018" loading="lazy"></a><figcaption>ABB RobotStudio I, 2018</figcaption></figure>
-    <figure><a href="img/certs/abb-irc5p-ips-2018.jpg"><img src="img/certs/abb-irc5p-ips-2018.jpg" alt="ABB Robotics Training certificate, IRC5P Integrated Process Solution (IPS), March 2018" loading="lazy"></a><figcaption>ABB IRC5P Integrated Process Solution, 2018</figcaption></figure>
-    <figure><a href="img/certs/fanuc-dispensetool-2017.jpg"><img src="img/certs/fanuc-dispensetool-2017.jpg" alt="FANUC certificate of completion, DispenseTool Operation and Programming, June 2017" loading="lazy"></a><figcaption>Fanuc DispenseTool Operation &amp; Programming, 2017</figcaption></figure>
-  </div>
+<section class="band tint" id="experience"><h2>Experience</h2><article class="job"><div class="when"><p class="dates">Feb 2023 – Present</p><p class="org">BMW Manufacturing · Greer, SC</p></div>
+<div class="what"><h3>Robot Specialist</h3><ul>
+<li>Lead programmer in the paint shop on ABB, Dürr, and Fanuc robots. I handle new model programming, design changes, and day-to-day improvements.</li>
+<li>When a robot goes down, I'm usually one of the people getting it back up. We hold <strong>95% equipment availability</strong>.</li>
+<li>Helped hold <strong>60-second station cycle times</strong> by tightening up paths and changing the order of steps (<a href="#cycle-time">see how</a>).</li>
+<li>Offline programming in RobotStudio, Process Simulate, and Dürr 3D Onsite. I also design and 3D print custom robot tooling.</li>
+</ul>
+<div class="photos three">
+<figure><img alt="Conveyor station with photoelectric sensors and vision hardware" loading="lazy" src="img/conveyor-sensors.jpg"/><figcaption>Sensor and vision station work</figcaption></figure>
+<figure><img alt="TRUMPF TruPrint 3000 metal 3D printer" loading="lazy" src="img/truprint-3000.jpg"/><figcaption>TruPrint 3000 metal 3D printer</figcaption></figure>
+<figure class="clip"><video aria-label="PVC sealer spraying from an Omni flat-tip nozzle during a pressure test" loop="" muted="" playsinline="" poster="img/pvc-flat-tip-poster.jpg" preload="metadata" src="img/pvc-flat-tip.mp4"></video><figcaption>Pressure-testing PVC with an Omni flat tip</figcaption></figure>
+</div></div></article>
+<article class="job"><div class="when"><p class="dates">Jan 2021 – Feb 2023</p><p class="org">Medtronic</p></div>
+<div class="what"><h3>Field Service Engineer</h3><ul>
+<li>Covered a <strong>32-account territory</strong> across South Carolina, western North Carolina, and east Tennessee, mostly on my own.</li>
+<li>Installed, repaired, and upgraded Puritan Bennett 980 and 840 ventilators in hospitals, including through COVID. There was no room for mistakes.</li>
+<li>Did engineering field changes and trained hospital biomed staff on site.</li>
+</ul>
+<div class="photos">
+<figure><img alt="Puritan Bennett 980 ventilators in a service shop" loading="lazy" src="img/pb980-shop.jpg"/><figcaption>PB980 ventilators in for service</figcaption></figure>
+<figure><img alt="Mark in scrubs in a hospital operating room" loading="lazy" src="img/field-or.jpg"/><figcaption>On site in the OR</figcaption></figure>
+</div></div></article>
+<article class="job"><div class="when"><p class="dates">Nov 2017 – Dec 2020</p><p class="org">ABB</p></div>
+<div class="what"><h3>Field Service Engineer</h3><ul>
+<li>Traveled to customer plants to commission new sealer and paint robot cells, from install until production took them over. That included BMW's new IPP4 paint line and the masking plug cell, and a bumper paint line at Honda.</li>
+<li>Programmed Flex Vision and pick-and-place applications. IRC5/IRC5P controllers and IPS paint systems.</li>
+<li>Programmed a 16-robot masking plug cell for BMW on robots and vision I'd never used before. It launched on time at a 60-second cycle and 95% plug success (<a href="#masking-plug">see the project</a>). I was named Employee of the Month for it.</li>
+<li>Cycle time improvements, troubleshooting, and repairs on site.</li>
+</ul>
+<div class="photos three">
+<figure><img alt="Paint booth with covered robots during a spray trial" loading="lazy" src="img/paint-booth.jpg"/><figcaption>Paint booth trial run</figcaption></figure>
+<figure><img alt="ABB robot with a feather duster tool in the IPP4 paint line at BMW" loading="lazy" src="img/ipp4-feather-duster-cell.jpg"/><figcaption>The IPP4 feather duster cell at BMW, which I commissioned</figcaption></figure>
+<figure><img alt="3D model of an ABB robot holding a feather duster tool" loading="lazy" src="img/feather-duster-cad.jpg"/><figcaption>3D model of the feather duster robot and tool</figcaption></figure>
+</div></div></article>
+<article class="job"><div class="when"><p class="dates">Aug 2011 – Nov 2017</p><p class="org">BMW Manufacturing · Greer, SC</p></div>
+<div class="what"><h3>Robot Programmer</h3><ul>
+<li>Created paint programs for new models and ran paint trial bodies.</li>
+<li>Troubleshot and corrected paint defects. Set up color tables for Bell RB1000 applicators.</li>
+<li>Member of the commissioning team for the IPP and Wax lines.</li>
+<li>Before programming I worked the paint line floor: repair, E-coat sanding, inspection and polish, and robot operator.</li>
+</ul>
+<div class="photos">
+<figure><img alt="Orange paint robots on both sides of an empty paint booth" loading="lazy" src="img/paint-booth-robots.jpg"/><figcaption>Paint robots in an empty booth</figcaption></figure>
+</div></div></article>
+<article class="job"><div class="when"><p class="dates">Sep 2010 – Jul 2011</p><p class="org">Morgan Corporation</p></div>
+<div class="what"><h3>Diesel Technician</h3><p>Where I got my start, doing overhauls and off-site repairs and keeping downtime low.</p>
+<div class="photos">
+<figure><img alt="A green tractor with its hood open and two heavy axles on stands in a shop bay" loading="lazy" src="img/morgan-bay.jpg"/><figcaption>My bay at Morgan, with a tractor and its axles torn down</figcaption></figure>
+</div></div></article>
 </section>
 
-<section class="section alt" id="homelab">
-  <div class="wrap">
-    <h2>Off the clock: the homelab</h2>
-    <p class="lede narrow">More and more of automation runs over the network, so I built one at home to learn on. Everything outside of robots I taught myself, mostly here. <a href="https://github.com/markmatheson/homelab" target="_blank" rel="noopener">My configs and notes are on GitHub.</a></p>
-    <div class="lab-grid">
-      <div class="lab"><h4>Virtualization</h4><p>Three-node Proxmox cluster with high availability and replication. The nodes are named after my kids.</p></div>
-      <div class="lab"><h4>Networking</h4><p>UniFi network split into VLANs, with WireGuard VPN and Cloudflare Tunnel so I can get in remotely without opening any ports.</p></div>
-      <div class="lab"><h4>Storage &amp; backup</h4><p>Synology NAS with snapshots that can't be changed and an offline backup drive, in case of ransomware.</p></div>
-      <div class="lab"><h4>Automation</h4><p>Home Assistant runs the house, including lights, presence, energy, and dashboards.</p></div>
-      <div class="lab"><h4>Self-hosted AI</h4><p>A local AI assistant on a Mac mini that watches the lab, answers questions, and flags problems.</p></div>
-      <div class="lab"><h4>Monitoring</h4><p>Every service is monitored and alerts me when something goes down, same as I'd want on a production line.</p></div>
-    </div>
-  </div>
+<section class="band" id="skills"><h2>Skills</h2>
+  <div class="split"><div class="rows"><div><h3>Troubleshooting & root cause</h3><p>Robots, electrical, mechanical, and fluid and pneumatic systems, usually with the line down and people waiting.</p></div><div><h3>Launch & commissioning</h3><p>New robot cells (sealer, paint, pick &amp; place), BMW IPP and Wax lines, customer-site installs.</p></div><div><h3>Continuous improvement</h3><p>Cutting cycle time, fixing repeat downtime and quality defects, and following issues until they're actually closed.</p></div><div><h3>Controls & networks</h3><p>Remote I/O, PROFINET couplers, the robot side of the PLC handshake, and plant network troubleshooting. I'm learning Siemens TIA Portal now.</p></div><div><h3>Safety</h3><p>ABB SafeMove 2 trained, lockout/tagout every day (trained at BMW and ABB), e-stops and safety circuits.</p></div><div><h3>Documentation & training</h3><p>Writing procedures, doing engineering field changes, and training customers on site.</p></div></div><div class="stack"><figure class="feature"><img alt="ABB RobotStudio simulation showing a robot and tool geometry" loading="lazy" src="img/robotstudio.jpg"/><figcaption>Offline programming in ABB RobotStudio</figcaption></figure><div class="pair"><figure><img alt="PLC training stand with Siemens PLCs, network switches, and remote I/O on a pegboard" loading="lazy" src="img/plc-training-stand.jpg"/><figcaption>The PLC training stand at work, where I'm learning TIA Portal</figcaption></figure>
+<figure><img alt="Siemens ET 200S remote I/O with PROFIsafe safety modules" loading="lazy" src="img/siemens-et200s.jpg"/><figcaption>Siemens ET 200S with PROFIsafe safety I/O on the stand</figcaption></figure></div></div></div>
+  <h2 class="sub">Software I use</h2><div class="rows three"><div><h3>ABB RobotStudio / RAPID</h3><p>Offline programming, plus path and cycle time work before I touch the real robot.</p></div><div><h3>Siemens Process Simulate</h3><p>Simulating and programming robot cells offline.</p></div><div><h3>Dürr 3D Onsite</h3><p>Offline paint programming for Dürr robots.</p></div><div><h3>ABB RobView</h3><p>Building operator screens and dashboards for the paint robots.</p></div><div><h3>ABB Flex Vision, ISRA Vision, VMT</h3><p>Setting up and troubleshooting the vision systems that guide the robots.</p></div><div><h3>Siemens TIA Portal</h3><p>Learning it now on the training stand.</p></div><div><h3>Autodesk Fusion, Bambu Studio</h3><p>Designing custom robot tooling and fixtures, then 3D printing them.</p></div><div><h3>Claude and Claude Code</h3><p>I use AI every day to help write and debug scripts, like the robot backup script, and to run my homelab. I decide how it should work, and I test everything before it goes anywhere near production.</p></div><div><h3>WinSCP, FileZilla</h3><p>Moving programs and backups on and off the robots, including the automated weekly backups.</p></div></div>
+  <h2 class="sub">Certifications and training</h2><div class="split certs"><ul class="chips">
+<li>ABB IRC5 Programming II (2020)</li><li>ABB SafeMove Pro (2019)</li><li>ABB Flex Vision (2019)</li>
+<li>ABB IRC5P Electrical Service (2018)</li><li>ABB RobotStudio I (2018)</li><li>ABB IRC5P Integrated Process Solution (2018)</li>
+<li>Fanuc DispenseTool Operation &amp; Programming (2017)</li>
+<li>Medtronic Puritan Bennett 980 Ventilator Service (2021)</li><li>Medtronic Puritan Bennett 840 Ventilator Service (2021)</li><li>CCNA (in progress)</li>
+<li>Associate Degree, Management &amp; Diesel Technology (WyoTech)</li>
+</ul><figure class="small"><img alt="Mark at Fanuc training holding a stack of course manuals" loading="lazy" src="img/fanuc-training.jpg"/><figcaption>At Fanuc training with the course manuals</figcaption></figure></div><div aria-label="Certificate scans" class="certrow" tabindex="0">
+<figure><a href="img/certs/medtronic-pb980-2021.jpg"><img alt="Medtronic certificate of completion, Puritan Bennett 980 Ventilator Service Seminar, February 2021" loading="lazy" src="img/certs/medtronic-pb980-2021.jpg"/></a><figcaption>Medtronic PB 980 Ventilator Service, 2021</figcaption></figure>
+<figure><a href="img/certs/medtronic-pb840-2021.jpg"><img alt="Medtronic certificate of completion, Puritan Bennett 840 Ventilator Service Seminar, May 2021" loading="lazy" src="img/certs/medtronic-pb840-2021.jpg"/></a><figcaption>Medtronic PB 840 Ventilator Service, 2021</figcaption></figure>
+<figure><a href="img/certs/abb-irc5-programming-2-2020.jpg"><img alt="ABB Robotics Training certificate, US425 IRC5 Programming II, January 2020" loading="lazy" src="img/certs/abb-irc5-programming-2-2020.jpg"/></a><figcaption>ABB IRC5 Programming II, 2020</figcaption></figure>
+<figure><a href="img/certs/abb-safemove-pro-2019.jpg"><img alt="ABB Robotics Training certificate, SafeMove Pro, March 2019" loading="lazy" src="img/certs/abb-safemove-pro-2019.jpg"/></a><figcaption>ABB SafeMove Pro, 2019</figcaption></figure>
+<figure><a href="img/certs/abb-flexvision-2019.jpg"><img alt="ABB Robotics Training certificate, Flexvision, March 2019" loading="lazy" src="img/certs/abb-flexvision-2019.jpg"/></a><figcaption>ABB Flex Vision, 2019</figcaption></figure>
+<figure><a href="img/certs/abb-irc5p-electrical-2018.jpg"><img alt="ABB Robotics Training certificate, IRC5P Electrical Service, December 2018" loading="lazy" src="img/certs/abb-irc5p-electrical-2018.jpg"/></a><figcaption>ABB IRC5P Electrical Service, 2018</figcaption></figure>
+<figure><a href="img/certs/abb-robotstudio-1-2018.jpg"><img alt="ABB Robotics Training certificate, RobotStudio I, May 2018" loading="lazy" src="img/certs/abb-robotstudio-1-2018.jpg"/></a><figcaption>ABB RobotStudio I, 2018</figcaption></figure>
+<figure><a href="img/certs/abb-irc5p-ips-2018.jpg"><img alt="ABB Robotics Training certificate, IRC5P Integrated Process Solution (IPS), March 2018" loading="lazy" src="img/certs/abb-irc5p-ips-2018.jpg"/></a><figcaption>ABB IRC5P Integrated Process Solution, 2018</figcaption></figure>
+<figure><a href="img/certs/fanuc-dispensetool-2017.jpg"><img alt="FANUC certificate of completion, DispenseTool Operation and Programming, June 2017" loading="lazy" src="img/certs/fanuc-dispensetool-2017.jpg"/></a><figcaption>Fanuc DispenseTool Operation &amp; Programming, 2017</figcaption></figure>
+</div>
 </section>
 
-<section class="wrap section" id="makegood">
-  <h2>Off the clock: printing mobility trainers</h2>
-  <div class="skills-grid">
-    <div>
-      <p class="lede">I volunteer as a maker with <a href="https://3d-mobility.org/" target="_blank" rel="noopener">MakeGood</a>. They connect families of kids with mobility challenges with people who can 3D print a Toddler Mobility Trainer for them, free to the family.</p>
-      <p>I've built two so far on my printers at home. It's a lot of print hours, but seeing a kid sit in one for the first time makes it worth it.</p>
-    </div>
-    <figure class="feature"><img src="img/makegood-delivery.jpg" alt="Mark kneeling beside a toddler seated in the purple and pink 3D printed mobility trainer he built" loading="lazy"><figcaption>Delivery day. Shared with her mom&#39;s permission.</figcaption></figure>
-  </div>
-</section>
+<section class="band teal" id="homelab"><h2>Off the clock: the homelab</h2><p class="lede narrow">More and more of automation runs over the network, so I built one at home to learn on. Everything outside of robots I taught myself, mostly here. <a href="https://github.com/markmatheson/homelab" rel="noopener" target="_blank">My configs and notes are on GitHub.</a></p><div class="rows three"><div><h3>Virtualization</h3><p>Three-node Proxmox cluster with high availability and replication. The nodes are named after my kids.</p></div><div><h3>Networking</h3><p>UniFi network split into VLANs, with Tailscale and Cloudflare Tunnel so I can get in remotely without forwarding any ports.</p></div><div><h3>Storage & backup</h3><p>Synology NAS with snapshots that can't be changed and an offline backup drive, in case of ransomware.</p></div><div><h3>Automation</h3><p>Home Assistant runs the house, including lights, presence, energy, and dashboards.</p></div><div><h3>Self-hosted AI</h3><p>A local AI assistant on a Mac mini that watches the lab, answers questions, and flags problems.</p></div><div><h3>Monitoring</h3><p>Every service is monitored and alerts me when something goes down, same as I'd want on a production line.</p></div></div></section>
 
-<section class="wrap section contact" id="contact">
-  <h2>Let's talk</h2>
-  <p class="lede narrow">I'm open to automation, controls, and field service roles. Reach out anytime.</p>
-  <div class="actions">
-    <a class="btn primary" href="mailto:mark@markmatheson.dev">mark@markmatheson.dev</a>
-    <a class="btn" href="https://www.linkedin.com/in/mark-matheson-bb3274138/" target="_blank" rel="noopener">LinkedIn</a>
-    <a class="btn" href="https://github.com/markmatheson" target="_blank" rel="noopener">GitHub</a>
-    <a class="btn" href="Mark_Matheson_Resume.pdf" download>Resume (PDF)</a>
-  </div>
-</section>
-
+<section class="band give" id="makegood"><figure><img alt="Mark kneeling beside a toddler seated in the purple and pink 3D printed mobility trainer he built" loading="lazy" src="img/makegood-delivery.jpg"/><figcaption>Delivery day. Shared with her mom's permission.</figcaption></figure><div><h2>Off the clock: printing mobility trainers</h2><p class="lede">I volunteer as a maker with <a href="https://3d-mobility.org/" rel="noopener" target="_blank">MakeGood</a>. They connect families of kids with mobility challenges with people who can 3D print a Toddler Mobility Trainer for them, free to the family.</p>
+<p>I've built two so far on my printers at home. It's a lot of print hours, but seeing a kid sit in one for the first time makes it worth it.</p></div></section>
 </main>
 
-<footer class="wrap footer">© 2026 Mark Matheson</footer>
-
+<footer class="band end" id="contact"><h2>Let's talk</h2><p class="lede">I'm open to automation, controls, and field service roles. Reach out anytime.</p>
+  <a class="mail" href="mailto:mark@markmatheson.dev">mark@markmatheson.dev</a>
+  <div class="actions"><a class="btn solid" href="Mark_Matheson_Resume.pdf" download>Resume (PDF)</a><a class="btn" href="https://www.linkedin.com/in/mark-matheson-bb3274138/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/markmatheson" target="_blank" rel="noopener">GitHub</a></div>
+  <p class="copy">© 2026 Mark Matheson</p></footer>
+<script src="robot.js?v=2026122101"></script>
 <script>
 (() => {
   // Race the two timelines: bar width = duration, so both rows run on one clock.
